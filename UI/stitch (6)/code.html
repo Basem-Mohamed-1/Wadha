@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wadha - Bank Statement</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e1e2e5",
+              "outline": "#71787d",
+              "secondary": "#4d616c",
+              "tertiary-container": "#633d07",
+              "on-surface-variant": "#40484c",
+              "on-secondary": "#ffffff",
+              "on-secondary-container": "#536772",
+              "primary-container": "#004b63",
+              "on-error-container": "#93000a",
+              "background": "#f8f9fb",
+              "surface": "#f8f9fb",
+              "surface-container-low": "#f2f4f6",
+              "secondary-fixed-dim": "#b5cad6",
+              "secondary-container": "#d0e6f2",
+              "on-primary-fixed-variant": "#044d65",
+              "on-background": "#191c1e",
+              "inverse-primary": "#96ceeb",
+              "inverse-on-surface": "#f0f1f3",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e7e8ea",
+              "surface-container-highest": "#e1e2e5",
+              "surface-dim": "#d9dadc",
+              "tertiary": "#462800",
+              "on-tertiary-fixed": "#2b1700",
+              "surface-bright": "#f8f9fb",
+              "surface-tint": "#2a657e",
+              "on-primary": "#ffffff",
+              "primary": "#003345",
+              "outline-variant": "#c0c7cd",
+              "on-tertiary-fixed-variant": "#653e08",
+              "error": "#ba1a1a",
+              "on-primary-container": "#83bad6",
+              "tertiary-fixed": "#ffddba",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#d0e6f2",
+              "on-tertiary-container": "#dfa96b",
+              "error-container": "#ffdad6",
+              "primary-fixed": "#bfe8ff",
+              "on-secondary-fixed": "#091e27",
+              "on-error": "#ffffff",
+              "surface-container": "#edeef0",
+              "on-primary-fixed": "#001f2b",
+              "on-surface": "#191c1e",
+              "on-secondary-fixed-variant": "#364954",
+              "primary-fixed-dim": "#96ceeb",
+              "tertiary-fixed-dim": "#f5bc7c",
+              "inverse-surface": "#2e3133"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#f8f9fb] dark:bg-[#191c1e] sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<img alt="User Profile" class="w-10 h-10 rounded-full bg-surface-container-high object-cover" data-alt="Minimalist circular portrait of a professional person" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd6seOt4VJ7JpwN890xXGZgfaQiPikEZ5o2Gzqy7vH9gFoZ2hyNPR7gMDYvWzVwhxeKlYdRq1Ac1egv6nFpqwY3BItJ1WB-0eg07-N7A3KZY84gSrnnAepGSLm09z3JtyAwm1V_Pf9NC5lQX6MrkR00OdNj_BC-I4URlJqXGyS2PxbcdDlontj02qg6BtgH6qnOFmXIYGEcJS0iir8RsWv6pIjkD-ckUcmUltMoQrihOjrxaalPrSX0y-shHHVexxrttj0_qaTUqY"/>
+<h1 class="text-[#003345] dark:text-white font-black tracking-tighter text-2xl">Wadha</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#f2f4f6] dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-[#003345] dark:text-[#f2f4f6]">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 space-y-12 pt-4">
+<!-- Statement Period & Headline -->
+<section>
+<p class="text-[0.75rem] uppercase tracking-[0.2em] font-semibold text-outline mb-2">Statement Analysis</p>
+<h2 class="text-5xl font-extrabold tracking-tight text-primary">August 2024</h2>
+</section>
+<!-- Summary Card (Editorial Style) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<div class="lg:col-span-8 bg-gradient-to-br from-primary to-primary-container rounded-[2rem] p-10 text-on-primary shadow-2xl relative overflow-hidden">
+<!-- Abstract Texture -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div class="relative z-10">
+<p class="text-sm font-medium opacity-80 uppercase tracking-widest mb-2">Total Balance</p>
+<div class="text-6xl font-extrabold tracking-tighter mb-12">$42,920.50</div>
+<div class="flex flex-wrap gap-12">
+<div>
+<p class="text-xs font-semibold opacity-70 uppercase tracking-widest mb-1">Total Income</p>
+<div class="text-2xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">arrow_upward</span>
+                                $12,400.00
+                            </div>
+</div>
+<div>
+<p class="text-xs font-semibold opacity-70 uppercase tracking-widest mb-1">Total Expenses</p>
+<div class="text-2xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">arrow_downward</span>
+                                $3,180.20
+                            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Insight Rail -->
+<div class="lg:col-span-4 bg-surface-container-highest/50 backdrop-blur-xl rounded-[2rem] p-8 border border-white/10 flex flex-col justify-between min-h-[320px]">
+<div>
+<h3 class="font-bold text-xl mb-6">Quick Insights</h3>
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<span class="text-sm font-medium">Savings Rate</span>
+</div>
+<span class="text-sm font-bold text-primary">74.2%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-1.5 rounded-full bg-emerald-600"></div>
+<span class="text-sm font-medium">Daily Average</span>
+</div>
+<span class="text-sm font-bold text-primary">$102.50</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-high py-4 rounded-xl font-bold text-sm text-primary hover:bg-surface-container-highest transition-all">
+                    Download Full PDF
+                </button>
+</div>
+</section>
+<!-- Bento Grid: Top Spending & Recent Significant Transactions -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Spending Categories -->
+<div class="space-y-8">
+<div>
+<h3 class="text-2xl font-extrabold tracking-tight mb-2">Top Spending</h3>
+<p class="text-sm text-outline">Where your money went this month</p>
+</div>
+<div class="space-y-4">
+<!-- Category 1 -->
+<div class="bg-surface-container-low p-6 rounded-[1.5rem] flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">home</span>
+</div>
+<div>
+<p class="font-bold text-lg">Rent &amp; Utilities</p>
+<p class="text-xs text-outline font-medium uppercase tracking-wider">Housing</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-lg text-primary">45%</p>
+<p class="text-xs text-outline">$1,431.00</p>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="bg-surface-container-low p-6 rounded-[1.5rem] flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">local_mall</span>
+</div>
+<div>
+<p class="font-bold text-lg">Groceries</p>
+<p class="text-xs text-outline font-medium uppercase tracking-wider">Lifestyle</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-lg text-primary">18%</p>
+<p class="text-xs text-outline">$572.40</p>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="bg-surface-container-low p-6 rounded-[1.5rem] flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">theater_comedy</span>
+</div>
+<div>
+<p class="font-bold text-lg">Entertainment</p>
+<p class="text-xs text-outline font-medium uppercase tracking-wider">Leisure</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-lg text-primary">12%</p>
+<p class="text-xs text-outline">$381.60</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Significant Transactions -->
+<div class="space-y-8">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="text-2xl font-extrabold tracking-tight mb-2">Significant Activity</h3>
+<p class="text-sm text-outline">Large movements in your account</p>
+</div>
+<button class="text-sm font-bold text-primary-container pb-1 border-b-2 border-primary-container/20">View all</button>
+</div>
+<div class="space-y-1">
+<!-- Transaction 1 -->
+<div class="flex items-center justify-between py-6 group cursor-pointer border-b border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Apple" class="w-full h-full object-cover" data-alt="Corporate technology company logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAESTdr8CnokVDbPYz_qxuyQmqj_mUF2LwMxL7atLdSQy16Kr1t7iY8OKkiaqn7YsUju5IobJ9GB73yrvpERUsSv1uVw0q0-IPCvHmfePD558agQPO9tX1X1u4bwhV_L58nmtn7JSz-qazvM6lEGp4Cads0B5BkAaMhTON5i3Zyvq3z97ZcPTVRJw3Z3aTsBzXe8SZviXhyTu-CUw46FkVIVrAAGjpmhD8ij76U9Wcemr-FhbGEaxw92UxCv4QoVbF0IDfTMwfLxto"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Apple Store Soho</p>
+<p class="text-xs text-outline">Aug 24, 2024 • Electronics</p>
+</div>
+</div>
+<p class="font-bold text-lg">-$1,299.00</p>
+</div>
+<!-- Transaction 2 -->
+<div class="flex items-center justify-between py-6 group cursor-pointer border-b border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Stripe" class="w-full h-full object-cover" data-alt="Finance company logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ-dj4MP2V5zGbDambF9cP67k9tDYWQ4o9t8_nQgf62SVwxpT5ur5CifUjSVXcL7hhqOh31NME-DyyKXmRUzyDfM9s1Wve2DN26-Jg-pYZMh05pArV4KReNFjEKFoC3f1BQOsLRa3lTeynQGrGn8wcqMT-wCoPYe_lHvOKopZQM_30SPn3c1Bxps2r6sUSN5pz_VYiT9ZfhoHqfdTgZfKdvbzftdMrciz4nr0VyI7P_9_JguZwvvtBQa_Aj7DzaAWMS4Hlirr_siI"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Stripe Payout</p>
+<p class="text-xs text-outline">Aug 21, 2024 • Income</p>
+</div>
+</div>
+<p class="font-bold text-lg text-emerald-600">+$8,450.00</p>
+</div>
+<!-- Transaction 3 -->
+<div class="flex items-center justify-between py-6 group cursor-pointer border-b border-outline-variant/10">
+<div class="flex items-center gap-5">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Whole Foods" class="w-full h-full object-cover" data-alt="Grocery chain logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-zFg_BAR9g3YEHEFsfw0K0rhfgW1dOZ93USYEb894ZiKnIwAdeiRgL50ua_jP1irUmreG50wey3YuomttXIl4T2xm1SCCNxrwag-Ct8nIzzX7O-BijbJQBe1q3ssuu524hl9s1KzxRyTKYSx3MWH3XFzuqt_MlQRXQQ2NGti78X8809J3rf3GV1uMwkERNGImarO7nFVyRqv5oXFiSADsfbWLFiZpv8iaEmk7Bc3JEa8mK7QFgD-ppVB5QJnDwdJu5DBN95EsXso"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Whole Foods Market</p>
+<p class="text-xs text-outline">Aug 18, 2024 • Groceries</p>
+</div>
+</div>
+<p class="font-bold text-lg">-$214.30</p>
+</div>
+<!-- Transaction 4 -->
+<div class="flex items-center justify-between py-6 group cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Airbnb" class="w-full h-full object-cover" data-alt="Travel company logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD57nLtU4eJJao_OcmpXVh0RB5ikxmyTezPPaU0PiwHfyrEa8RbD_oyUyKZMbRMfNTM-oGEQs0cBbQhm-M5L-UReW0DsKTZ7oamblj2cUWCKk47lFgMIct41wODMF7_52aLuQCaGEBLQId6CopTBegD98SaTmCfeOL-m2t_NRX4_F3yXXRSKoKsonxQpoeS3SzcDY90Ov97UcoA1jFU9pXPlTkH9MJj93xerV9njBZLpxvBxr1_IWoqWiSMo_kZA9AOWEV-mYeNVvw"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Airbnb Europe</p>
+<p class="text-xs text-outline">Aug 12, 2024 • Travel</p>
+</div>
+</div>
+<p class="font-bold text-lg">-$845.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-3 bg-white/80 dark:bg-[#191c1e]/80 backdrop-blur-xl shadow-[0_-4px_30px_0_rgba(0,0,0,0.04)] z-50 border-t border-black/5 dark:border-white/5">
+<a class="flex flex-col items-center justify-center text-[#191c1e]/60 dark:text-[#c0c7cd] px-5 py-1.5 transition-all hover:text-[#003345]" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#004b63] text-white rounded-xl px-5 py-1.5 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#191c1e]/60 dark:text-[#c0c7cd] px-5 py-1.5 transition-all hover:text-[#003345]" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

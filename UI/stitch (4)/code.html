@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-surface": "#191c1e",
+                        "on-secondary-fixed-variant": "#364954",
+                        "primary-fixed-dim": "#96ceeb",
+                        "tertiary-fixed-dim": "#f5bc7c",
+                        "inverse-surface": "#2e3133",
+                        "primary-fixed": "#bfe8ff",
+                        "on-secondary-fixed": "#091e27",
+                        "on-error": "#ffffff",
+                        "surface-container": "#edeef0",
+                        "on-primary-fixed": "#001f2b",
+                        "tertiary-fixed": "#ffddba",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d0e6f2",
+                        "on-tertiary-container": "#dfa96b",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#2b1700",
+                        "surface-bright": "#f8f9fb",
+                        "surface-tint": "#2a657e",
+                        "on-primary": "#ffffff",
+                        "primary": "#003345",
+                        "outline-variant": "#c0c7cd",
+                        "on-tertiary-fixed-variant": "#653e08",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#83bad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e7e8ea",
+                        "surface-container-highest": "#e1e2e5",
+                        "surface-dim": "#d9dadc",
+                        "tertiary": "#462800",
+                        "on-primary-fixed-variant": "#044d65",
+                        "on-background": "#191c1e",
+                        "inverse-primary": "#96ceeb",
+                        "inverse-on-surface": "#f0f1f3",
+                        "primary-container": "#004b63",
+                        "on-error-container": "#93000a",
+                        "background": "#f8f9fb",
+                        "surface": "#f8f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed-dim": "#b5cad6",
+                        "secondary-container": "#d0e6f2",
+                        "surface-variant": "#e1e2e5",
+                        "outline": "#71787d",
+                        "secondary": "#4d616c",
+                        "tertiary-container": "#633d07",
+                        "on-surface-variant": "#40484c",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#536772"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; -webkit-font-smoothing: antialiased; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="bg-[#f8f9fb] dark:bg-[#191c1e] text-[#003345] dark:text-[#f8f9fb] font-['Manrope'] font-black tracking-tighter text-2xl uppercase docked full-width top-0 z-50 w-full">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+<div class="text-[#003345] dark:text-[#f8f9fb] font-extrabold tracking-[0.2em]">WADHA</div>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant/20">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="User profile circular avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOYcHiN6C8NXu187K-ZR75JVplmcUku6DtkEYjWxW9mr43RYvGy7kB9pJUZjLOd5WFmH5SM9qTMzgdYAccaRZwyiFA-iJb9G9XkzTa3axSfW40YjkyQn14kjX70Nr1TS-c3X4Gd7-wytbIrhtPhZIMMsy30gCA5JlfHBsKK8PCExmnVQ4Za2d8O25kdYhORcLHsl7a-QObQ8iZd265Fq1FRsbAAp_FUQ8zTL9RmNflTIBUjh9mhxOoE_oDEGgI8CJtuAtFDU7JTWA"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-md px-6 pt-8 pb-32 flex flex-col gap-8">
+<!-- Header Section -->
+<section class="flex flex-col gap-2">
+<span class="text-primary-container font-label text-[10px] tracking-[0.2em] uppercase font-bold">Step 2 of 3</span>
+<h1 class="text-[3.5rem] font-extrabold leading-[1] tracking-tighter text-primary">Upload<br/>Methods</h1>
+<p class="text-on-surface-variant font-body text-sm max-w-[280px] mt-2">Choose your preferred way to provide financial data for analysis.</p>
+</section>
+<!-- Options Grid -->
+<div class="flex flex-col gap-6">
+<!-- Recommended Method: Connect Bank -->
+<button class="relative group active:scale-[0.98] transition-all duration-300 text-left">
+<div class="absolute -top-3 left-6 z-10 bg-primary-container text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Recommended</div>
+<div class="bg-gradient-to-br from-primary to-primary-container p-8 rounded-xl flex flex-col gap-12 shadow-xl shadow-primary-container/20">
+<div class="flex justify-between items-start">
+<div class="bg-white/10 w-14 h-14 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<span class="material-symbols-outlined text-white/40 group-hover:text-white transition-colors">arrow_forward_ios</span>
+</div>
+<div>
+<h3 class="text-white text-2xl font-bold tracking-tight">Connect Your Bank</h3>
+<p class="text-white/70 text-sm mt-1">Real-time sync via secure open banking</p>
+</div>
+</div>
+</button>
+<!-- Method 2: Scan Physical -->
+<button class="active:scale-[0.98] transition-all duration-300 text-left bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl flex flex-col gap-12 hover:bg-surface-container-low">
+<div class="flex justify-between items-start">
+<div class="bg-primary/5 w-14 h-14 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">photo_camera</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">arrow_forward_ios</span>
+</div>
+<div>
+<h3 class="text-primary text-2xl font-bold tracking-tight">Scan Physical Statement</h3>
+<p class="text-on-surface-variant text-sm mt-1">Use camera to capture paper documents</p>
+</div>
+</button>
+<!-- Method 3: Upload File -->
+<button class="active:scale-[0.98] transition-all duration-300 text-left bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl flex flex-col gap-12 hover:bg-surface-container-low">
+<div class="flex justify-between items-start">
+<div class="bg-primary/5 w-14 h-14 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">picture_as_pdf</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">arrow_forward_ios</span>
+</div>
+<div>
+<h3 class="text-primary text-2xl font-bold tracking-tight">Upload File</h3>
+<p class="text-on-surface-variant text-sm mt-1">PDF, CSV, or JPEG from your device</p>
+</div>
+</button>
+</div>
+<!-- Security Note -->
+<div class="mt-4 flex items-center justify-center gap-2 py-4 px-6 bg-surface-container-low rounded-lg">
+<span class="material-symbols-outlined text-outline text-lg">encrypted</span>
+<span class="text-[10px] uppercase tracking-widest font-bold text-outline">End-to-End Encrypted Data Processing</span>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-white/80 dark:bg-[#191c1e]/80 backdrop-blur-xl shadow-[0_-4px_30px_rgba(0,0,0,0.04)] border-t border-[#c0c7cd]/20">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-[#c0c7cd] dark:text-[#44474a] transition-all duration-300 ease-out active:scale-90 hover:text-[#003345]" href="#">
+<span class="material-symbols-outlined mb-1">home_app_logo</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">Home</span>
+</a>
+<!-- History - Mapping current intent to 'Add Statement' flow which relates to history/management -->
+<a class="flex flex-col items-center justify-center text-[#003345] dark:text-[#ffffff] relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-[#003345] after:rounded-full transition-all duration-300 ease-out active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">History</span>
+</a>
+<!-- Settings -->
+<a class="flex flex-col items-center justify-center text-[#c0c7cd] dark:text-[#44474a] transition-all duration-300 ease-out active:scale-90 hover:text-[#003345]" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-['Manrope'] font-bold text-[10px] tracking-widest uppercase">Settings</span>
+</a>
+</nav>
+</body></html>

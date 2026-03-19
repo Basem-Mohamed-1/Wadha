@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wadha - Create Account</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary": "#4d616c",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#bfe8ff",
+              "secondary-fixed-dim": "#b5cad6",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#2e3133",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "surface-container-highest": "#e1e2e5",
+              "primary-container": "#004b63",
+              "on-primary-fixed-variant": "#044d65",
+              "on-background": "#191c1e",
+              "on-tertiary-fixed-variant": "#653e08",
+              "on-secondary-container": "#536772",
+              "surface": "#f8f9fb",
+              "on-secondary": "#ffffff",
+              "secondary-container": "#d0e6f2",
+              "on-tertiary-container": "#dfa96b",
+              "on-surface": "#191c1e",
+              "background": "#f8f9fb",
+              "outline": "#71787d",
+              "tertiary-container": "#633d07",
+              "tertiary-fixed-dim": "#f5bc7c",
+              "on-primary-fixed": "#001f2b",
+              "error-container": "#ffdad6",
+              "inverse-primary": "#96ceeb",
+              "secondary-fixed": "#d0e6f2",
+              "surface-variant": "#e1e2e5",
+              "outline-variant": "#c0c7cd",
+              "on-tertiary-fixed": "#2b1700",
+              "on-primary-container": "#83bad6",
+              "error": "#ba1a1a",
+              "on-secondary-fixed": "#091e27",
+              "tertiary": "#462800",
+              "surface-container": "#edeef0",
+              "tertiary-fixed": "#ffddba",
+              "on-tertiary": "#ffffff",
+              "surface-container-high": "#e7e8ea",
+              "primary": "#003345",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#40484c",
+              "on-secondary-fixed-variant": "#364954",
+              "surface-dim": "#d9dadc",
+              "surface-bright": "#f8f9fb",
+              "primary-fixed-dim": "#96ceeb",
+              "surface-tint": "#2a657e",
+              "inverse-on-surface": "#f0f1f3"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar-hide */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col items-center justify-center p-0 m-0 overflow-hidden">
+<!-- iPhone Canvas Container (Approximate Pro Max aspect ratio) -->
+<main class="relative w-full max-w-[430px] h-screen max-h-[932px] bg-surface flex flex-col overflow-y-auto no-scrollbar shadow-2xl md:rounded-[3rem] md:border-[8px] md:border-on-surface">
+<!-- Status Bar Space (Mobile Feel) -->
+<div class="h-12 w-full flex items-center justify-between px-8 pt-4">
+<span class="text-sm font-bold">9:41</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">battery_full</span>
+</div>
+</div>
+<!-- Top Header / Logo Section -->
+<header class="w-full flex flex-col items-center pt-12 pb-8 px-8">
+<div class="mb-8">
+<span class="text-[#003345] font-extrabold tracking-tighter text-4xl">Wadha</span>
+</div>
+<div class="w-full text-left">
+<h1 class="font-headline text-4xl font-extrabold text-primary tracking-tight leading-tight">Create Account</h1>
+<p class="font-body text-secondary mt-2 text-sm">Start your journey with Wadha's architectural financial precision.</p>
+</div>
+</header>
+<!-- Form Section -->
+<section class="flex-1 px-8 pb-12 flex flex-col gap-6">
+<form class="flex flex-col gap-5">
+<!-- Full Name Field -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label text-[10px] uppercase tracking-[0.1em] text-outline font-semibold ml-1">Full Name</label>
+<div class="relative group">
+<input class="w-full h-14 bg-surface-container-lowest rounded-xl px-4 text-on-surface font-body border border-outline-variant/20 focus:border-primary focus:ring-0 transition-all placeholder:text-outline-variant/60" placeholder="Enter your legal name" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label text-[10px] uppercase tracking-[0.1em] text-outline font-semibold ml-1">Email Address</label>
+<div class="relative group">
+<input class="w-full h-14 bg-surface-container-lowest rounded-xl px-4 text-on-surface font-body border border-outline-variant/20 focus:border-primary focus:ring-0 transition-all placeholder:text-outline-variant/60" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label text-[10px] uppercase tracking-[0.1em] text-outline font-semibold ml-1">Password</label>
+<div class="relative group">
+<input class="w-full h-14 bg-surface-container-lowest rounded-xl px-4 text-on-surface font-body border border-outline-variant/20 focus:border-primary focus:ring-0 transition-all placeholder:text-outline-variant/60" placeholder="Minimum 8 characters" type="password"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline-variant cursor-pointer">visibility</span>
+</div>
+</div>
+<!-- Terms & Conditions (Implicit) -->
+<p class="text-[11px] text-outline leading-relaxed px-1">
+                    By signing up, you agree to our <span class="text-primary font-semibold">Terms of Service</span> and <span class="text-primary font-semibold">Privacy Policy</span>.
+                </p>
+<!-- Primary Sign Up Button -->
+<button class="w-full h-14 mt-4 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold rounded-xl shadow-lg shadow-primary/10 active:scale-95 transition-transform flex items-center justify-center gap-2" type="submit">
+                    Sign Up
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative py-4 flex items-center">
+<div class="flex-grow border-t border-outline-variant/20"></div>
+<span class="flex-shrink mx-4 font-label text-[10px] uppercase tracking-widest text-outline">or continue with</span>
+<div class="flex-grow border-t border-outline-variant/20"></div>
+</div>
+<!-- Social Options -->
+<div class="grid grid-cols-2 gap-4">
+<button class="h-14 flex items-center justify-center gap-3 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:bg-surface-container-low transition-colors active:scale-95">
+<div class="w-5 h-5 flex items-center justify-center">
+<img alt="Google" class="w-full h-full grayscale opacity-70" data-alt="Google brand logo icon grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBIzM0esPC1h9WwcnexPB2c3-XnAzMSKq3JxTg5vwBDvH5Vgx9Oc-NO-XkDCPWqyeGXdy96ZiPFsUEbTmhg4ySGPkodgSe0laWg3MpDGLc3eyjYVOAUZvCyOnNSyXQZRImUlyAUbXJqa2iUmxLpFVuTy9YRvEfZvM_Gs_RxO3F0NIcYG689XRHf0juaiqD_2nHIxtf6hqdTSURuTY3Mu_2Clkux9R76zp6HEOTisCJ_aMYrDgB5XNRc7wGAZw7a64xzmeEl78nyRQ"/>
+</div>
+<span class="text-sm font-semibold text-on-surface">Google</span>
+</button>
+<button class="h-14 flex items-center justify-center gap-3 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[22px] text-on-surface" style="font-variation-settings: 'FILL' 1;">ios</span>
+<span class="text-sm font-semibold text-on-surface">Apple</span>
+</button>
+</div>
+<!-- Log In Link -->
+<div class="mt-auto pt-8 pb-4 text-center">
+<p class="font-body text-sm text-secondary">
+                    Already have an account? 
+                    <a class="text-primary font-bold ml-1 hover:underline transition-all" href="#">Log in</a>
+</p>
+</div>
+</section>
+<!-- Decorative Anchor Element (Wadha Aesthetic) -->
+<div class="absolute -bottom-12 -right-12 w-48 h-48 bg-primary-container opacity-5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-20 -left-12 w-32 h-32 bg-secondary-container opacity-10 rounded-full blur-2xl pointer-events-none"></div>
+<!-- Home Indicator (Mobile UX) -->
+<div class="w-full flex justify-center pb-2">
+<div class="w-32 h-1.5 bg-on-surface/10 rounded-full"></div>
+</div>
+</main>
+<!-- Desktop Footer (Only visible on large screens) -->
+<footer class="hidden md:flex w-full mt-8 max-w-7xl justify-between items-center px-8 py-4 opacity-50">
+<p class="font-manrope text-xs text-slate-500">© 2024 Wadha Financial. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="font-manrope text-xs text-slate-500">Privacy Policy</span>
+<span class="font-manrope text-xs text-slate-500">Terms of Service</span>
+<span class="font-manrope text-xs text-slate-500">Help Center</span>
+</div>
+</footer>
+</body></html>

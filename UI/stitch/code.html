@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wadha - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#edeef0",
+              "on-primary-container": "#83bad6",
+              "inverse-on-surface": "#f0f1f3",
+              "on-secondary-fixed": "#0e1e24",
+              "primary-fixed-dim": "#96ceeb",
+              "on-tertiary-fixed-variant": "#653e08",
+              "surface-container-highest": "#e1e2e5",
+              "tertiary-fixed": "#ffddba",
+              "primary": "#003345",
+              "surface-variant": "#e1e2e5",
+              "surface": "#f8f9fb",
+              "on-tertiary-container": "#dfa96b",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#f8f9fb",
+              "on-secondary-fixed-variant": "#394951",
+              "on-surface-variant": "#40484c",
+              "on-surface": "#191c1e",
+              "on-background": "#191c1e",
+              "surface-dim": "#d9dadc",
+              "on-primary-fixed-variant": "#044d65",
+              "surface-tint": "#2a657e",
+              "primary-fixed": "#bfe8ff",
+              "outline": "#71787d",
+              "tertiary": "#462800",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#2b1700",
+              "on-secondary-container": "#57676f",
+              "tertiary-fixed-dim": "#f5bc7c",
+              "inverse-primary": "#96ceeb",
+              "secondary": "#516169",
+              "on-primary-fixed": "#001f2b",
+              "secondary-fixed-dim": "#b8c9d2",
+              "surface-container-low": "#f2f4f6",
+              "error": "#ba1a1a",
+              "on-secondary": "#ffffff",
+              "background": "#f8f9fb",
+              "primary-container": "#004b63",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c0c7cd",
+              "secondary-container": "#d4e5ef",
+              "surface-container-high": "#e7e8ea",
+              "secondary-fixed": "#d4e5ef",
+              "on-error": "#ffffff",
+              "tertiary-container": "#633d07",
+              "error-container": "#ffdad6",
+              "inverse-surface": "#2e3133"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        background: rgba(242, 244, 246, 0.8);
+        backdrop-filter: blur(12px);
+      }
+      .bg-gradient-primary {
+        background: linear-gradient(135deg, #003345 0%, #004b63 100%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="min-h-screen flex flex-col md:flex-row">
+<!-- Brand Visual Side (Asymmetric Layout) -->
+<div class="hidden md:flex md:w-1/2 lg:w-3/5 bg-primary relative items-center justify-center p-24 overflow-hidden">
+<div class="absolute inset-0 opacity-20" data-alt="Abstract geometric financial data visualization pattern" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8ZmFikurKL7S3_f66MtUhvrbb-CVe3xiKHjDYtrjSX_TdYn_scwDweCYg91uGoW1LTEimS5ahr7OWD2c6WfLYKZ-SaN0zdB0FvnO0tDDdSNKEc43vvjAkJV5MkdWg7OtHEMHvO4q0VLkBuSUGNOBbcb6RVeUdSwdjn1agEGuNJurDV0rlQQVDA4qEoYfM0Z4F1gUad8_hrRhjDqG01eXFo241gCHvn7k3h1BeRhzyCwpdp37bviQ-Z7zYoGwJ-BJSdcTIDbl7xl4'); background-size: cover; background-position: center;"></div>
+<div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-primary via-primary/90 to-transparent"></div>
+<div class="relative z-10 max-w-xl">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-5xl text-primary-fixed" data-icon="account_balance_wallet">account_balance_wallet</span>
+<h1 class="font-headline font-extrabold text-5xl tracking-tight text-white">Wadha</h1>
+</div>
+<h2 class="font-headline font-bold text-4xl text-primary-fixed mb-6 leading-tight">Simplifying Your Finances</h2>
+<p class="text-on-primary-container text-lg leading-relaxed max-w-md">
+                    Experience the Digital Wadha. A professional sanctuary for your financial data, where precision meets clarity.
+                </p>
+<div class="mt-12 flex gap-4">
+<div class="p-6 rounded-xl bg-white/5 backdrop-blur-md border border-white/10 flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="security">security</span>
+<span class="font-headline font-bold text-white">Bank-Grade Security</span>
+<span class="text-on-primary-container text-sm">256-bit encryption for all your sensitive data.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Login Form Side -->
+<main class="flex-1 flex flex-col justify-center px-6 py-12 md:px-20 lg:px-24 bg-surface">
+<!-- Mobile Logo (Only visible on small screens) -->
+<div class="md:hidden flex flex-col items-center mb-12">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="account_balance_wallet">account_balance_wallet</span>
+<h1 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Wadha</h1>
+</div>
+<p class="font-label text-on-surface-variant uppercase tracking-widest text-xs">Simplifying Your Finances</p>
+</div>
+<div class="max-w-md w-full mx-auto">
+<header class="mb-10">
+<h2 class="font-headline font-extrabold text-3xl text-on-surface mb-2">Welcome Back</h2>
+<p class="text-on-surface-variant font-body">Sign in to your financial dashboard.</p>
+</header>
+<form class="space-y-6">
+<!-- Email Input -->
+<div class="space-y-2">
+<label class="font-label text-sm font-semibold text-on-surface-variant block ml-1" for="email">Email Address</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors" data-icon="mail">mail</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none text-on-surface placeholder:text-outline" id="email" name="email" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="space-y-2">
+<div class="flex justify-between items-center ml-1">
+<label class="font-label text-sm font-semibold text-on-surface-variant block" for="password">Password</label>
+<a class="text-xs font-bold text-primary hover:underline transition-all" href="#">Forgot password?</a>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors" data-icon="lock">lock</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none text-on-surface placeholder:text-outline" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center gap-2 ml-1">
+<input class="rounded border-outline-variant text-primary focus:ring-primary cursor-pointer" id="remember" type="checkbox"/>
+<label class="text-sm text-on-surface-variant cursor-pointer" for="remember">Remember this device</label>
+</div>
+<!-- Primary Action -->
+<button class="w-full bg-gradient-primary text-on-primary font-headline font-bold py-4 rounded-xl shadow-lg shadow-primary/10 hover:shadow-primary/20 active:scale-95 transition-all duration-150 flex items-center justify-center gap-2" type="submit">
+                        Log In
+                        <span class="material-symbols-outlined text-xl" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Alternative Login -->
+<div class="mt-10 relative">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-surface-container-highest"></div>
+</div>
+<div class="relative flex justify-center text-sm">
+<span class="px-4 bg-surface text-on-surface-variant font-label uppercase tracking-tighter text-xs">Or continue with</span>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 px-4 py-3 bg-surface-container-lowest border border-outline-variant/30 rounded-xl hover:bg-surface-container-low transition-colors">
+<img alt="Google" class="w-5 h-5" data-alt="Google logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD3jHIb-fqLMddrgjqxnEwC0fl7XZSC07YC7nv39klfFkp9Nctznb4wku4s4u2XSwyOcNKmbGHdzeyvf6scVZKv54wlYXcCBb53KT1R4ai5QQgo3Z48g3KUFrhuzKuyNnKp-lPrJslVBJK8wufbT0lRZwdAJHk2rClJNbr8RKgLKMXHjvzAGPzYkJthX3XlDZZAzmGPdbBZ2PooBbArQdBMCcleFsanPn0pTytzpbd5d6tb7q78umVKSe4D4vYn3SH37Km4W6Miu8"/>
+<span class="text-sm font-semibold text-on-surface-variant">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 px-4 py-3 bg-surface-container-lowest border border-outline-variant/30 rounded-xl hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-xl text-on-surface" data-icon="apple">ios</span>
+<span class="text-sm font-semibold text-on-surface-variant">Apple</span>
+</button>
+</div>
+<!-- Footer Action -->
+<p class="mt-12 text-center text-on-surface-variant font-body">
+                    Don't have an account? 
+                    <a class="text-primary font-bold hover:underline decoration-primary/30 underline-offset-4 ml-1" href="#">Sign Up</a>
+</p>
+<footer class="mt-16 flex justify-center gap-6">
+<a class="text-xs text-outline hover:text-on-surface-variant transition-colors" href="#">Privacy Policy</a>
+<a class="text-xs text-outline hover:text-on-surface-variant transition-colors" href="#">Terms of Service</a>
+</footer>
+</div>
+</main>
+</div>
+</body></html>

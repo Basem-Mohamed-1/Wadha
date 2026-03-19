@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wadha - Analysis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#bfe8ff",
+              "on-error": "#ffffff",
+              "surface-dim": "#d9dadc",
+              "outline-variant": "#c0c7cd",
+              "on-tertiary-container": "#dfa96b",
+              "secondary": "#4d616c",
+              "tertiary-fixed": "#ffddba",
+              "surface-container-highest": "#e1e2e5",
+              "surface": "#f8f9fb",
+              "error": "#ba1a1a",
+              "on-error-container": "#93000a",
+              "surface-container": "#edeef0",
+              "on-secondary-fixed": "#091e27",
+              "on-primary-fixed-variant": "#044d65",
+              "inverse-primary": "#96ceeb",
+              "on-background": "#191c1e",
+              "on-primary-container": "#83bad6",
+              "outline": "#71787d",
+              "inverse-surface": "#2e3133",
+              "secondary-container": "#d0e6f2",
+              "on-tertiary": "#ffffff",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#96ceeb",
+              "on-surface": "#191c1e",
+              "surface-variant": "#e1e2e5",
+              "error-container": "#ffdad6",
+              "tertiary": "#462800",
+              "surface-container-high": "#e7e8ea",
+              "on-secondary": "#ffffff",
+              "primary": "#003345",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f6",
+              "on-secondary-container": "#536772",
+              "tertiary-fixed-dim": "#f5bc7c",
+              "surface-tint": "#2a657e",
+              "secondary-fixed-dim": "#b5cad6",
+              "inverse-on-surface": "#f0f1f3",
+              "surface-bright": "#f8f9fb",
+              "secondary-fixed": "#d0e6f2",
+              "tertiary-container": "#633d07",
+              "on-secondary-fixed-variant": "#364954",
+              "primary-container": "#004b63",
+              "on-tertiary-fixed-variant": "#653e08",
+              "background": "#f8f9fb",
+              "on-surface-variant": "#40484c",
+              "on-primary-fixed": "#001f2b",
+              "on-tertiary-fixed": "#2b1700"
+            },
+            fontFamily: {
+              "headline": ["Manrope", "sans-serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes subtle-pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.85; transform: scale(0.98); }
+        }
+        .animate-subtle {
+            animation: subtle-pulse 3s ease-in-out infinite;
+        }
+        .loader-ring {
+            border-top-color: transparent;
+            border-bottom-color: transparent;
+            border-left-color: #004B63;
+            border-right-color: #004B63;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 z-50 w-full px-6 py-4 flex justify-between items-center bg-[#f8f9fb] dark:bg-[#003345]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#004B63] dark:text-[#ffffff]">account_balance_wallet</span>
+</div>
+<h1 class="font-manrope text-2xl font-extrabold text-[#003345] dark:text-[#f8f9fb] tracking-tighter">Wadha</h1>
+<div class="w-10"></div> <!-- Spacer for centering title -->
+</header>
+<!-- Main Content: Loading Canvas -->
+<main class="relative h-screen flex flex-col items-center justify-center px-8">
+<!-- Architectural Anchor Section -->
+<div class="relative w-full max-w-sm flex flex-col items-center text-center">
+<!-- Circular Loading Indicator -->
+<div class="relative mb-16 flex items-center justify-center">
+<!-- Static Outer Ring -->
+<div class="absolute w-48 h-48 rounded-full border border-outline-variant opacity-20"></div>
+<!-- Rotating Loading Ring -->
+<div class="w-40 h-40 border-4 rounded-full border-primary-container loader-ring animate-[spin_2s_linear_infinite]"></div>
+<!-- Inner Brand Mark / Aesthetic Core -->
+<div class="absolute w-24 h-24 bg-surface-container-low rounded-full flex items-center justify-center animate-subtle shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">analytics</span>
+</div>
+</div>
+<!-- Content Hierarchy -->
+<div class="space-y-4">
+<h2 class="text-on-surface font-headline font-extrabold text-[2rem] leading-tight tracking-tight">
+                    Analyzing your statement...
+                </h2>
+<p class="text-on-surface-variant font-body text-base tracking-wide opacity-80">
+                    Simplifying your finances to uncover the architectural essence of your spending.
+                </p>
+<div class="pt-6">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-primary font-bold">
+                        Processing Secure Data
+                    </span>
+<div class="mt-4 flex justify-center gap-1">
+<span class="w-1.5 h-1.5 bg-primary rounded-full animate-[bounce_1s_infinite_100ms]"></span>
+<span class="w-1.5 h-1.5 bg-primary rounded-full animate-[bounce_1s_infinite_200ms]"></span>
+<span class="w-1.5 h-1.5 bg-primary rounded-full animate-[bounce_1s_infinite_300ms]"></span>
+</div>
+</div>
+</div>
+<!-- Subtle Subtext -->
+<p class="absolute -bottom-32 text-on-surface-variant font-label text-xs tracking-widest opacity-40 uppercase">
+                This may take a few moments.
+            </p>
+</div>
+<!-- Background Aesthetic Elements (Intentional Asymmetry) -->
+<div class="absolute top-1/4 -left-20 w-64 h-64 bg-primary-container opacity-[0.03] rounded-full blur-[100px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-80 h-80 bg-primary opacity-[0.05] rounded-full blur-[120px]"></div>
+</main>
+<!-- Footer Shell -->
+<footer class="fixed bottom-0 w-full flex flex-col items-center justify-center pb-8 opacity-40 bg-transparent">
+<p class="font-manrope text-[10px] uppercase tracking-widest font-medium text-[#004B63] dark:text-[#f8f9fb]">
+            © 2024 Wadha Financial. Secured Analysis.
+        </p>
+<div class="flex gap-4 mt-2">
+<span class="font-manrope text-[10px] uppercase tracking-widest font-medium text-slate-400 dark:text-slate-500 hover:text-[#004B63] dark:hover:text-white transition-colors cursor-pointer">Privacy</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-medium text-slate-400 dark:text-slate-500 hover:text-[#004B63] dark:hover:text-white transition-colors cursor-pointer">Terms</span>
+</div>
+</footer>
+<!-- Insight Rail Placeholder (Bespoke Wadha Component) -->
+<div class="hidden md:flex fixed right-0 top-0 h-full w-16 bg-surface-container-highest/30 backdrop-blur-xl border-l border-outline-variant/10 flex-col items-center py-20 gap-8">
+<span class="material-symbols-outlined text-primary-container opacity-40 cursor-pointer hover:opacity-100 transition-opacity">lock</span>
+<span class="material-symbols-outlined text-primary-container opacity-40 cursor-pointer hover:opacity-100 transition-opacity">shield</span>
+<span class="material-symbols-outlined text-primary-container opacity-40 cursor-pointer hover:opacity-100 transition-opacity">verified_user</span>
+</div>
+</body></html>

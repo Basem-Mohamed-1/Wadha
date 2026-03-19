@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wadha - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary": "#462800",
+                        "surface-dim": "#d9dadc",
+                        "surface-container-high": "#e7e8ea",
+                        "surface-container-highest": "#e1e2e5",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f0f1f3",
+                        "on-primary-fixed-variant": "#044d65",
+                        "on-background": "#191c1e",
+                        "inverse-primary": "#96ceeb",
+                        "secondary-container": "#d0e6f2",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed-dim": "#b5cad6",
+                        "background": "#f8f9fb",
+                        "surface": "#f8f9fb",
+                        "primary-container": "#004b63",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#536772",
+                        "tertiary-container": "#633d07",
+                        "on-surface-variant": "#40484c",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#4d616c",
+                        "surface-variant": "#e1e2e5",
+                        "outline": "#71787d",
+                        "tertiary-fixed-dim": "#f5bc7c",
+                        "inverse-surface": "#2e3133",
+                        "primary-fixed-dim": "#96ceeb",
+                        "on-secondary-fixed-variant": "#364954",
+                        "on-surface": "#191c1e",
+                        "surface-container": "#edeef0",
+                        "on-primary-fixed": "#001f2b",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#bfe8ff",
+                        "on-secondary-fixed": "#091e27",
+                        "tertiary-fixed": "#ffddba",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d0e6f2",
+                        "on-tertiary-container": "#dfa96b",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#83bad6",
+                        "surface-tint": "#2a657e",
+                        "on-primary": "#ffffff",
+                        "primary": "#003345",
+                        "outline-variant": "#c0c7cd",
+                        "on-tertiary-fixed-variant": "#653e08",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#2b1700",
+                        "surface-bright": "#f8f9fb"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#f8f9fb] dark:bg-slate-900 sticky top-0 z-50 no-border bg-[#f2f4f6] dark:bg-slate-800/50 flat no shadows">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform duration-150 text-[#003345] dark:text-[#004b63]">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold text-2xl tracking-tight text-[#003345] dark:text-[#004b63]">Settings</h1>
+</div>
+<div class="flex gap-4">
+<span class="text-[#003345] dark:text-[#f8f9fb] font-extrabold text-xl tracking-tighter">WADHA</span>
+</div>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 py-8 space-y-12">
+<!-- Profile Section -->
+<section class="flex flex-col items-center gap-6">
+<div class="relative">
+<div class="w-32 h-32 rounded-full overflow-hidden bg-surface-container-high ring-4 ring-primary/5">
+<img alt="User Portrait" class="w-full h-full object-cover" data-alt="Professional male portrait for user profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa8SWuqrxY3oexIOepunat2p38bkKpE4mz-4ZatTyYIlFisYxLQVaduggBjWdv7jfnURgA8tE9bwxglRoLJ1C9h5i84Y7NQyEhGfProAG1FekF5CTG-7hIRmY23qqFyy4P9I-elw5cNsnU9MkMqpfuv5_Zb4ZBn9CEkwz7XGcNW-MZUw_Hmwoo0Y3m2nIKRIHpgO60euPekRKlO4QBaD9kTddl80GK-k4ef_tlTNdiVKBWqmyj72D7KGTpRKdF-ctqu8P9Pd3N0JE"/>
+</div>
+<button class="absolute bottom-1 right-1 bg-primary-container text-on-primary-container p-2 rounded-full shadow-lg active:scale-90 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+</button>
+</div>
+<div class="text-center">
+<h2 class="text-3xl font-extrabold tracking-tight text-primary">Adham El-Shazly</h2>
+<p class="text-on-surface-variant font-medium opacity-70">Premium Anchor Member</p>
+</div>
+</section>
+<!-- Account Section -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xs uppercase tracking-[0.2em] font-bold text-on-surface-variant/60">Account &amp; Security</h3>
+</div>
+<div class="space-y-4">
+<!-- Layout Customization -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between hover:bg-surface-container-low transition-colors duration-300">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="dashboard_customize">dashboard_customize</span>
+</div>
+<div>
+<p class="font-bold text-lg text-primary">Layout Customization</p>
+<p class="text-sm text-on-surface-variant">Switch themes and dashboard views</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Biometrics -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between hover:bg-surface-container-low transition-colors duration-300">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+</div>
+<div>
+<p class="font-bold text-lg text-primary">Biometrics Security</p>
+<p class="text-sm text-on-surface-variant">Face ID and Fingerprint access</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Connected Banks Section -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xs uppercase tracking-[0.2em] font-bold text-on-surface-variant/60">Connected Institutions</h3>
+<button class="text-xs font-bold text-primary-container tracking-wider flex items-center gap-1 hover:underline">
+                    REFRESH ALL <span class="material-symbols-outlined text-sm" data-icon="sync">sync</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Bank Card 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/10 flex flex-col justify-between h-40 group hover:border-primary-container/20 transition-all">
+<div class="flex justify-between items-start">
+<div class="bg-primary/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance">account_balance</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant opacity-0 group-hover:opacity-100 transition-opacity" data-icon="more_vert">more_vert</span>
+</div>
+<div>
+<p class="font-bold text-primary">CIB</p>
+<p class="text-sm font-medium tracking-widest text-on-surface-variant">****1234</p>
+</div>
+</div>
+<!-- Bank Card 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/10 flex flex-col justify-between h-40 group hover:border-primary-container/20 transition-all">
+<div class="flex justify-between items-start">
+<div class="bg-primary/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance">account_balance</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant opacity-0 group-hover:opacity-100 transition-opacity" data-icon="more_vert">more_vert</span>
+</div>
+<div>
+<p class="font-bold text-primary">NBE</p>
+<p class="text-sm font-medium tracking-widest text-on-surface-variant">****5678</p>
+</div>
+</div>
+<!-- Connect New Bank Button -->
+<button class="md:col-span-2 border-2 border-dashed border-outline-variant/30 rounded-xl p-8 flex flex-col items-center justify-center gap-3 hover:bg-primary/5 hover:border-primary-container/40 transition-all group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-outline group-hover:bg-primary-container group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+<span class="font-bold text-on-surface-variant group-hover:text-primary">Connect New Bank</span>
+</button>
+</div>
+</section>
+<!-- Logout Section -->
+<section class="pt-10">
+<button class="w-full bg-error-container text-on-error-container font-bold py-5 rounded-xl flex items-center justify-center gap-3 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                Logout from Wadha
+            </button>
+<p class="text-center text-[10px] uppercase tracking-[0.3em] text-on-surface-variant/40 mt-8 font-bold">Version 2.4.0 Horizon</p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_-4px_30px_rgba(25,28,30,0.04)] no-border bg-[#f2f4f6] dark:bg-slate-800/40">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-[#191c1e] dark:text-slate-400 px-4 py-2 opacity-70 hover:opacity-100 transition-opacity active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-bold">Home</span>
+</a>
+<!-- Banks -->
+<a class="flex flex-col items-center justify-center text-[#191c1e] dark:text-slate-400 px-4 py-2 opacity-70 hover:opacity-100 transition-opacity active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="account_balance">account_balance</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-bold">Banks</span>
+</a>
+<!-- History -->
+<a class="flex flex-col items-center justify-center text-[#191c1e] dark:text-slate-400 px-4 py-2 opacity-70 hover:opacity-100 transition-opacity active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-bold">History</span>
+</a>
+<!-- Settings (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#004b63] text-white rounded-xl px-4 py-2 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="settings">settings</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest font-bold">Settings</span>
+</a>
+</nav>
+</body></html>
